@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Currency Converter",
+  "description": "A smart currency converter powered by Google Gemini, featuring real-time AI-estimated rates, historical trend visualization, and AI-driven market insights.",
+  "requestFramePermissions": []
+}
